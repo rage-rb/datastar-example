@@ -12,3 +12,5 @@ gem "rage-rb", github: "rage-rb/rage", branch: "sse"
 gem "sqlite3"
 gem "activerecord"
 gem "standalone_migrations", require: false
+
+gem "datastar", "~> 1.0"
