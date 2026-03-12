@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "rage-rb", github: "rage-rb/rage", branch: "sse"
+gem "rage-rb", "~> 1.22"
 
 # Build JSON APIs with ease
 # gem "alba"
